@@ -6,7 +6,7 @@
 * Make sure your video is in the same folder as the BS-CLI and you named it input.
 * The file must also be mp4.
 
-### resampling instantly finishes and there's no output
+### resampling instantly finishes with no output
 ![resampling finished](https://i.imgur.com/V2zw9mz.png)
 
 * Make sure you correctly inputted all the settings.
