@@ -1,6 +1,6 @@
 ## Common Problems
 
-### input.mp4 not found
+### input not found
 ![input not found](https://i.imgur.com/nmXZ5oj.png)
 
 * Make sure your video is in the same folder as the BS-CLI and you named it input.
